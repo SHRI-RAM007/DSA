@@ -1,0 +1,18 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int num, reverse = 0;
+
+    cout << "Enter an integer: ";
+    cin >> num;
+
+    while (num != 0) {
+        int digit = num % 10;      // Get last digit
+        reverse = reverse * 10 + digit; // Append digit to reverse
+        num = num / 10;            // Remove last digit
+    }
+
+    cout << "Reversed number: " << reverse << endl;
+    return 0;
+}
